@@ -1,0 +1,9 @@
+{
+  "health": 0,
+  "home": 1,
+  "personal": 2,
+  "school": 3,
+  "shopping": 4,
+  "social": 5,
+  "work": 6
+}

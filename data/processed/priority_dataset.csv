@@ -1,0 +1,659 @@
+text,priority
+submit report now,urgent
+finish task immediately,urgent
+complete assignment today,urgent
+do homework now,urgent
+send email immediately,urgent
+call client today,urgent
+fix issue now,urgent
+update system today,urgent
+review document immediately,urgent
+submit form now,urgent
+finish project today,urgent
+complete work immediately,urgent
+do task now,urgent
+send report today,urgent
+call back immediately,urgent
+fix problem now,urgent
+update files today,urgent
+review code immediately,urgent
+submit application now,urgent
+finish assignment today,urgent
+complete homework immediately,urgent
+do work now,urgent
+send invoice today,urgent
+call meeting immediately,urgent
+fix error now,urgent
+submit tax documents before deadline today,urgent
+fix critical bug in production system,urgent
+call doctor about test results immediately,urgent
+pay overdue electricity bill now,urgent
+pick up kids from school in 30 minutes,urgent
+respond to client emergency request,urgent
+take medication that was missed this morning,urgent
+fix water leak in basement right away,urgent
+submit job application before it closes today,urgent
+renew expired passport for trip next week,urgent
+emergency meeting with ceo in one hour,urgent
+server is down need to fix immediately,urgent
+baby has high fever call pediatrician now,urgent
+car broke down on highway need tow truck,urgent
+forgot wallet at restaurant closing soon,urgent
+deadline for proposal submission is in two hours,urgent
+urgent email from top client needs response,urgent
+fire alarm going off check house now,urgent
+forgot to turn off stove at home,urgent
+credit card was stolen report immediately,urgent
+apartment flooding call plumber right now,urgent
+missed important court hearing reschedule asap,urgent
+passport needed for flight tomorrow morning,urgent
+urgent security breach in system,urgent
+child locked in car call emergency services,urgent
+gas leak detected evacuate and call utility,urgent
+forgot important document at office closing now,urgent
+urgent callback from hospital about parent,urgent
+power outage affecting critical equipment now,urgent
+urgent visa application deadline today,urgent
+forgot to pick up prescription before pharmacy closes,urgent
+emergency dental appointment tooth broke,urgent
+urgent callback from school about child,urgent
+last day to register for exam today,urgent
+urgent package delivery signature needed now,urgent
+submit report to boss before end of day,urgent
+critical system update must install now,urgent
+emergency vet appointment for sick pet,urgent
+urgent meeting with lawyer in thirty minutes,urgent
+forgot to submit timesheet payroll closes today,urgent
+urgent response needed for legal notice,urgent
+emergency plumber needed pipe burst,urgent
+critical deadline for grant application today,urgent
+urgent car repair needed for work tomorrow,urgent
+emergency childcare needed for sick child,urgent
+urgent flight rebooking due to cancellation,urgent
+critical bug affecting all users fix now,urgent
+urgent prescription refill needed today,urgent
+emergency locksmith needed locked out,urgent
+urgent payment needed to avoid late fee,urgent
+critical data backup before system maintenance,urgent
+urgent signature needed on contract today,urgent
+emergency meeting with principal about child,urgent
+urgent response to audit request,urgent
+critical security patch must apply now,urgent
+urgent callback to insurance about claim,urgent
+emergency roof repair before storm tonight,urgent
+urgent document notarization needed today,urgent
+critical server migration happening now,urgent
+urgent blood test results need discussion,urgent
+emergency car towing service needed,urgent
+urgent response to customer complaint,urgent
+critical presentation materials needed now,urgent
+urgent dental work before infection spreads,urgent
+emergency babysitter needed right away,urgent
+urgent tax filing deadline is today,urgent
+critical password reset before account locks,urgent
+urgent meeting with hr about issue,urgent
+emergency home repair before guests arrive,urgent
+urgent callback from bank about fraud,urgent
+critical backup before hard drive fails,urgent
+urgent response to legal summons,urgent
+emergency pet surgery needed today,urgent
+urgent flight check in closes soon,urgent
+critical system restore needed now,urgent
+urgent meeting with accountant before deadline,urgent
+emergency tire change on highway,urgent
+urgent response to job offer expires today,urgent
+critical database backup before upgrade,urgent
+urgent callback from doctor about results,urgent
+emergency plumbing repair before water damage,urgent
+urgent package pickup before office closes,urgent
+critical security incident response needed,urgent
+urgent meeting with client to save contract,urgent
+emergency generator repair during outage,urgent
+urgent response to eviction notice,urgent
+critical system reboot required now,urgent
+urgent callback from school nurse,urgent
+emergency lockout service needed,urgent
+urgent payment to avoid service disconnection,urgent
+critical file recovery before deletion,urgent
+urgent meeting with supervisor about crisis,urgent
+emergency veterinary care needed immediately,urgent
+urgent response to court summons,urgent
+critical network outage affecting business,urgent
+urgent callback from hospital emergency room,urgent
+emergency glass repair for broken window,urgent
+urgent document submission before office closes,urgent
+critical data migration must complete today,urgent
+urgent meeting with lawyer about lawsuit,urgent
+emergency heating repair in winter,urgent
+urgent response to building violation notice,urgent
+critical backup verification before disaster,urgent
+urgent callback from police about incident,urgent
+emergency roadside assistance needed now,urgent
+urgent payment to avoid foreclosure,urgent
+critical system security audit today,urgent
+urgent meeting with principal about suspension,urgent
+emergency dental extraction needed,urgent
+urgent response to irs audit notice,urgent
+critical server failover happening now,urgent
+urgent callback from specialist about diagnosis,urgent
+emergency appliance repair before food spoils,urgent
+urgent document signing before deal expires,urgent
+critical password change after breach,urgent
+urgent meeting with hr about termination,urgent
+emergency pet boarding needed immediately,urgent
+urgent response to lease termination notice,urgent
+critical system patch before exploit,urgent
+urgent callback from attorney about case,urgent
+emergency car rental needed for work,urgent
+urgent payment to avoid credit damage,urgent
+critical data restore from backup now,urgent
+urgent meeting with boss about performance,urgent
+emergency home security repair after break in,urgent
+urgent response to insurance claim denial,urgent
+critical network security incident response,urgent
+urgent callback from hospital about surgery,urgent
+emergency furnace repair in cold weather,urgent
+urgent document retrieval before shredding,urgent
+critical system upgrade must complete tonight,urgent
+urgent meeting with client to prevent lawsuit,urgent
+emergency pest control needed immediately,urgent
+urgent response to building code violation,urgent
+critical backup before ransomware attack,urgent
+urgent callback from cardiologist about heart,urgent
+emergency water heater replacement needed,urgent
+urgent payment to avoid repossession,urgent
+critical security certificate renewal today,urgent
+urgent meeting with union representative,urgent
+emergency roof tarp before rain damage,urgent
+urgent response to trademark infringement,urgent
+critical system failover test now,urgent
+urgent callback from oncologist about results,urgent
+emergency septic system repair needed,urgent
+urgent document notarization before deadline expires,urgent
+maybe submit report,low
+consider finishing task,low
+think about assignment,low
+possibly do homework,low
+might send email,low
+could call client,low
+perhaps fix issue,low
+maybe update system,low
+consider reviewing document,low
+possibly submit form,low
+might finish project,low
+could complete work,low
+perhaps do task,low
+maybe send report,low
+consider calling back,low
+possibly fix problem,low
+might update files,low
+could review code,low
+perhaps submit application,low
+maybe finish assignment,low
+sort through old magazines,low
+organize photo collection from last year,low
+watch documentary on streaming service,low
+browse new restaurants in the area,low
+read articles saved for later,low
+reorganize bookshelf by genre,low
+explore new hiking trails nearby,low
+update social media profile picture,low
+look into learning a new language,low
+research vacation destinations for next year,low
+browse online shopping for home decor,low
+watch tutorial videos for new hobby,low
+explore local museums and galleries,low
+read blog posts about favorite topics,low
+organize old receipts and paperwork,low
+browse recipes for future cooking,low
+research family tree and genealogy,low
+watch recorded tv shows from last month,low
+organize music playlist by mood,low
+browse photography tips and techniques,low
+explore new podcast series,low
+read product reviews for future purchases,low
+organize old greeting cards and letters,low
+browse fashion trends for inspiration,low
+research historical topics of interest,low
+watch cooking shows for entertainment,low
+organize digital bookmarks and favorites,low
+browse art and design websites,low
+research different coffee brewing methods,low
+watch travel vlogs about dream destinations,low
+organize old school papers and memories,low
+browse gardening ideas for someday,low
+research different dog breeds for future pet,low
+watch documentary series about nature,low
+browse interior design ideas for inspiration,low
+flip through old photo albums,low
+watch funny cat videos online,low
+browse vintage clothing stores,low
+read celebrity gossip magazines,low
+organize old concert tickets,low
+watch reality tv shows,low
+browse meme collections,low
+read comic strips online,low
+organize old birthday cards,low
+watch movie trailers for upcoming films,low
+browse antique shops for fun,low
+read horoscope predictions,low
+organize old travel brochures,low
+watch makeup tutorial videos,low
+browse thrift stores for treasures,low
+read fan fiction stories,low
+organize old postcards collection,low
+watch unboxing videos,low
+browse craft fair ideas,low
+read entertainment news,low
+organize old magazine cutouts,low
+watch pet videos compilation,low
+browse flea markets on weekends,low
+read advice columns,low
+organize old ticket stubs,low
+watch home renovation shows,low
+browse yard sales in neighborhood,low
+read celebrity interviews,low
+organize old newspaper clippings,low
+watch fashion show recordings,low
+browse estate sales listings,low
+read movie reviews,low
+organize old calendar pages,low
+watch stand up comedy specials,low
+browse auction websites casually,low
+read gossip blogs,low
+organize old sticker collections,low
+watch game show reruns,low
+browse swap meet finds,low
+read astrology articles,low
+organize old button collection,low
+watch talent show auditions,low
+browse garage sale advertisements,low
+read lifestyle magazines,low
+organize old ribbon collection,low
+watch prank videos,low
+browse consignment shop offerings,low
+read entertainment weekly,low
+organize old fabric scraps,low
+watch blooper reels,low
+browse secondhand bookstores,low
+read people magazine,low
+organize old wrapping paper,low
+watch red carpet events,low
+browse discount stores,low
+read tabloid headlines,low
+organize old craft magazines,low
+watch awards show reruns,low
+browse dollar store finds,low
+read celebrity style guides,low
+organize old pattern collection,low
+watch viral video compilations,low
+browse clearance sections,low
+read entertainment tonight recaps,low
+organize old bead collection,low
+watch late night talk shows,low
+browse outlet mall sales,low
+read fashion magazines,low
+organize old yarn stash,low
+watch celebrity game shows,low
+browse thrift haul videos,low
+read pop culture articles,low
+organize old embroidery floss,low
+watch home shopping network,low
+browse markdown items,low
+read celebrity baby news,low
+organize old scrapbook supplies,low
+watch infomercials for fun,low
+browse liquidation sales,low
+read wedding announcement sections,low
+organize old stamp collection duplicates,low
+watch celebrity roast specials,low
+browse penny saver ads,low
+read society page news,low
+organize old coin collection extras,low
+watch celebrity interview compilations,low
+browse free stuff listings,low
+read entertainment gossip columns,low
+organize old trading card duplicates,low
+watch reality show reunions,low
+browse giveaway announcements,low
+read lifestyle blog posts,low
+organize old stationery collection,low
+watch behind the scenes footage,low
+browse sample sale notifications,low
+read celebrity fashion fails,low
+organize old greeting card collection,low
+watch bloopers and outtakes,low
+browse freebies and samples,low
+read entertainment industry news,low
+organize old postage stamp extras,low
+watch celebrity prank shows,low
+browse donation pickup schedules,low
+read society column updates,low
+organize old collectible duplicates,low
+watch awards show fashion reviews,low
+browse neighborhood bulletin boards,low
+read entertainment magazine back issues,low
+submit report this week,high
+finish task soon,high
+complete assignment this week,high
+do homework this week,high
+send email soon,high
+call client this week,high
+fix issue soon,high
+update system this week,high
+review document soon,high
+submit form this week,high
+finish project soon,high
+complete work this week,high
+do task soon,high
+send report this week,high
+call back soon,high
+fix problem this week,high
+update files soon,high
+review code this week,high
+submit application soon,high
+finish assignment this week,high
+finish project report due this week,high
+prepare for important presentation tomorrow,high
+schedule dentist appointment for tooth pain,high
+complete assignment due in two days,high
+book flight tickets for business trip,high
+review and sign contract documents,high
+fix broken refrigerator this weekend,high
+call insurance company about claim,high
+study for final exam next week,high
+send invoice to client by end of week,high
+submit quarterly tax return by friday,high
+prepare budget proposal for board meeting,high
+complete job application due thursday,high
+schedule important medical test,high
+finish coding project before sprint ends,high
+review legal documents for signing,high
+prepare for job interview on wednesday,high
+complete grant application this week,high
+schedule parent teacher conference,high
+finish writing article for publication deadline,high
+prepare materials for workshop next week,high
+complete certification exam registration,high
+review and approve team deliverables,high
+schedule important business call with partner,high
+finish remodeling project before guests arrive,high
+complete insurance claim paperwork,high
+prepare for performance review meeting,high
+finish wedding planning tasks this week,high
+complete loan application documents,high
+schedule car repair before road trip,high
+finish packing for international trip,high
+complete tax audit preparation,high
+prepare for licensing exam next week,high
+finish home inspection repairs before sale,high
+complete background check paperwork urgently,high
+prepare presentation for conference next week,high
+finish quarterly financial report,high
+complete medical tests before surgery,high
+schedule important client meeting this week,high
+finish product launch preparation,high
+complete visa application for trip,high
+prepare for board of directors meeting,high
+finish marketing campaign before deadline,high
+complete annual review documentation,high
+schedule follow up with specialist,high
+finish website redesign before launch,high
+complete patent application submission,high
+prepare for investor pitch meeting,high
+finish manuscript editing before publication,high
+complete home sale paperwork,high
+schedule surgery consultation soon,high
+finish semester project before break,high
+complete merger documentation review,high
+prepare for custody hearing next week,high
+finish app development before beta release,high
+complete divorce paperwork filing,high
+schedule mri scan for diagnosis,high
+finish business plan for funding,high
+complete property inspection before closing,high
+prepare for tenure review committee,high
+finish album recording before tour,high
+complete adoption paperwork processing,high
+schedule colonoscopy screening,high
+finish thesis defense preparation,high
+complete securities filing deadline,high
+prepare for accreditation site visit,high
+finish construction project before winter,high
+complete workers compensation claim,high
+schedule cardiac stress test,high
+finish book manuscript before contract expires,high
+complete environmental impact assessment,high
+prepare for immigration interview,high
+finish clinical trial enrollment,high
+complete trademark registration filing,high
+schedule endoscopy procedure,high
+finish dissertation proposal defense,high
+complete bankruptcy filing paperwork,high
+prepare for bar exam next month,high
+finish film production before festival,high
+complete fda approval documentation,high
+schedule biopsy appointment soon,high
+finish architectural plans for permit,high
+complete ipo prospectus filing,high
+prepare for medical board examination,high
+finish archaeological excavation before season ends,high
+complete patent infringement response,high
+schedule cardiac catheterization procedure,high
+finish pharmaceutical trial documentation,high
+complete antitrust filing requirements,high
+prepare for phd qualifying exams,high
+finish documentary filming before funding ends,high
+complete sec investigation response,high
+schedule transplant evaluation appointment,high
+finish clinical research protocol approval,high
+complete merger and acquisition due diligence,high
+prepare for professional licensing board review,high
+finish grant proposal before funding cycle closes,high
+complete regulatory compliance audit,high
+schedule genetic counseling appointment,high
+finish vaccine trial phase completion,high
+complete class action lawsuit response,high
+prepare for congressional testimony,high
+finish museum exhibition installation,high
+complete environmental remediation plan,high
+schedule oncology treatment planning,high
+finish software security audit,high
+complete international arbitration preparation,high
+prepare for medical malpractice deposition,high
+finish archaeological site documentation,high
+complete antitrust investigation response,high
+schedule neurosurgery consultation,high
+finish pharmaceutical manufacturing validation,high
+complete securities fraud investigation,high
+prepare for patent litigation trial,high
+finish clinical trial data analysis,high
+complete regulatory agency inspection,high
+schedule transplant surgery evaluation,high
+finish environmental impact mitigation,high
+complete merger regulatory approval,high
+prepare for medical specialty board certification,high
+finish archaeological artifact conservation,high
+complete patent portfolio valuation,high
+schedule cardiac surgery pre op testing,high
+finish pharmaceutical bioequivalence study,high
+complete antitrust merger review,high
+prepare for immigration asylum hearing,high
+finish clinical research ethics approval,high
+complete securities offering registration,high
+schedule organ donation evaluation,high
+finish environmental compliance certification,high
+complete merger integration planning,high
+prepare for medical expert witness testimony,high
+finish archaeological excavation report,high
+complete patent licensing negotiation,high
+schedule cancer treatment second opinion,high
+finish pharmaceutical stability testing,high
+complete antitrust compliance program,high
+prepare for immigration deportation defense,high
+finish clinical trial regulatory submission,high
+complete securities class action defense,high
+schedule transplant compatibility testing,high
+finish environmental site assessment,high
+complete merger shareholder approval,high
+prepare for medical board disciplinary hearing,high
+submit report,normal
+finish task,normal
+complete assignment,normal
+do homework,normal
+send email,normal
+call client,normal
+fix issue,normal
+update system,normal
+review document,normal
+submit form,normal
+finish project,normal
+complete work,normal
+do task,normal
+send report,normal
+call back,normal
+fix problem,normal
+update files,normal
+review code,normal
+submit application,normal
+finish assignment,normal
+organize desk and workspace,normal
+update contact list with new numbers,normal
+read book for book club meeting,normal
+plan menu for next week,normal
+backup computer files,normal
+clean out email inbox,normal
+research new laptop options,normal
+schedule car maintenance appointment,normal
+buy birthday gift for friend next month,normal
+learn new recipe to try,normal
+update software on devices,normal
+organize digital photo library,normal
+review monthly budget and expenses,normal
+plan weekend activities,normal
+research vacation spots for summer,normal
+update resume with recent experience,normal
+organize closet and seasonal clothes,normal
+plan grocery list for the week,normal
+review subscription services and cancel unused,normal
+update emergency contact information,normal
+organize kitchen pantry,normal
+plan home improvement projects,normal
+review and update social media profiles,normal
+organize bookshelf and donate books,normal
+plan meal prep for next week,normal
+update calendar with upcoming events,normal
+organize craft supplies and materials,normal
+review insurance policies and coverage,normal
+plan garden layout for spring,normal
+update passwords for online accounts,normal
+organize garage and storage areas,normal
+review credit card statements,normal
+plan exercise routine for month,normal
+update address book with new contacts,normal
+organize important documents and files,normal
+clean out garage this weekend,normal
+water plants in the garden,normal
+reply to non urgent emails,normal
+sort laundry by colors,normal
+check weather forecast for week,normal
+organize kitchen cabinets,normal
+update phone apps to latest versions,normal
+plan next month budget,normal
+review bank statements,normal
+organize bathroom medicine cabinet,normal
+plan weekly meal schedule,normal
+update linkedin profile,normal
+clean windows in living room,normal
+organize kids toys and games,normal
+review cell phone plan options,normal
+plan birthday party for next month,normal
+update emergency kit supplies,normal
+organize home office supplies,normal
+review streaming service subscriptions,normal
+plan spring cleaning schedule,normal
+update computer antivirus software,normal
+organize holiday decorations storage,normal
+review car insurance coverage,normal
+plan summer vacation activities,normal
+update professional certifications,normal
+organize craft room materials,normal
+review retirement account statements,normal
+plan thanksgiving dinner menu,normal
+update home inventory for insurance,normal
+organize spice rack in kitchen,normal
+review utility bills for savings,normal
+plan new year resolutions,normal
+update family photo albums,normal
+organize tool shed and equipment,normal
+review health insurance benefits,normal
+plan garden planting schedule,normal
+update will and estate documents,normal
+organize recipe collection,normal
+review investment portfolio performance,normal
+plan home maintenance schedule,normal
+update emergency contact cards,normal
+organize sewing supplies and fabric,normal
+review credit report annually,normal
+plan holiday gift shopping list,normal
+update passport photos for renewal,normal
+organize fishing tackle and gear,normal
+review mortgage refinancing options,normal
+plan camping trip for summer,normal
+update home security system,normal
+organize sports equipment storage,normal
+review dental insurance coverage,normal
+plan weekly exercise schedule,normal
+update professional development goals,normal
+organize art supplies and materials,normal
+review property tax assessment,normal
+plan home energy efficiency improvements,normal
+update vehicle registration renewal,normal
+organize music collection and playlists,normal
+review long term care insurance,normal
+plan vegetable garden layout,normal
+update professional network contacts,normal
+organize board games and puzzles,normal
+review homeowners association rules,normal
+plan monthly date night activities,normal
+update smoke detector batteries,normal
+organize camping gear and supplies,normal
+review life insurance policy needs,normal
+plan holiday travel arrangements,normal
+update medication list for doctor,normal
+organize craft beer collection,normal
+review disability insurance coverage,normal
+plan home theater setup upgrade,normal
+update professional portfolio samples,normal
+organize wine collection inventory,normal
+review umbrella insurance coverage,normal
+plan backyard landscaping project,normal
+update family emergency plan,normal
+organize photography equipment,normal
+review flood insurance requirements,normal
+plan weekly grocery shopping trips,normal
+update professional bio and headshot,normal
+organize holiday card mailing list,normal
+review earthquake insurance options,normal
+plan monthly book club selections,normal
+update home maintenance checklist,normal
+organize pet supplies and medications,normal
+review auto insurance deductibles,normal
+plan annual family reunion,normal
+update professional references list,normal
+organize vintage record collection,normal
+review renters insurance coverage,normal
+plan seasonal wardrobe rotation,normal
+update computer backup schedule,normal
+organize coin and stamp collections,normal
+review travel insurance for trips,normal
+plan monthly budget review meeting,normal
+update professional skills training,normal
+organize model train collection,normal
+review cyber insurance needs,normal
+plan weekly menu and recipes,normal
+update home fire escape plan,normal
+organize comic book collection,normal
+review business insurance policies,normal
+plan annual physical exam,normal
+update professional certifications renewal,normal
